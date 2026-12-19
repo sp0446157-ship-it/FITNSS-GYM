@@ -1,0 +1,536 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080808;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #111;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-bottom: 2px solid red;
+}
+
+header h1 {
+    color: white;
+    font-size: 28px;
+}
+
+span {
+    color: #ff1515;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: red;
+}
+
+.hero {
+    min-height: 570px;
+    background:
+    linear-gradient(90deg, #000 10%, #0009 65%, #0005),
+    url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 8%;
+}
+
+.hero-content h2 {
+    font-size: clamp(40px, 7vw, 75px);
+    font-weight: 900;
+    text-shadow: 3px 3px 10px red;
+}
+
+.hero-content p {
+    margin: 20px 0;
+    font-size: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background: red;
+    color: white;
+    padding: 14px 28px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.4s;
+}
+
+.btn:hover {
+    background: white;
+    color: red;
+    transform: translateY(-5px);
+}
+
+section:not(.hero) {
+    padding: 65px 10%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 2;
+    color: #ccc;
+}
+
+.card {
+    background: linear-gradient(145deg, #242424, #090909);
+    border: 1px solid #ff1515;
+    padding: 40px 25px;
+    max-width: 380px;
+    margin: 20px auto;
+    border-radius: 15px;
+    box-shadow: 0 15px 30px #ff000033;
+    transform: perspective(900px) rotateX(2deg);
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: perspective(900px) rotateY(5deg) translateY(-10px);
+    box-shadow: 0 20px 40px #ff000066;
+}
+
+.card h3 {
+    font-size: 25px;
+    margin-bottom: 15px;
+    color: red;
+}
+
+.card h1 {
+    font-size: 55px;
+    color: red;
+    margin: 20px;
+    text-shadow: 0 0 15px red;
+}
+
+.card p {
+    margin: 15px;
+    color: #ddd;
+}
+
+.contact p {
+    margin: 18px;
+    font-size: 18px;
+}
+
+footer {
+    background: #151515;
+    text-align: center;
+    padding: 25px;
+    border-top: 2px solid red;
+    color: #aaa;
+}
+
+@media(max-width: 700px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .hero {
+        min-height: 450px;
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080808;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #111;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-bottom: 2px solid red;
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+span {
+    color: #ff1515;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: red;
+}
+
+.hero {
+    min-height: 600px;
+    background:
+    linear-gradient(90deg, #000 10%, #0009),
+    url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 8%;
+}
+
+.hero-content h2 {
+    font-size: clamp(42px, 7vw, 75px);
+    margin: 15px 0;
+    text-shadow: 0 0 20px red;
+}
+
+.hero-content p {
+    margin: 15px 0;
+    color: #ddd;
+}
+
+.tag {
+    color: red !important;
+    letter-spacing: 4px;
+}
+
+.btn {
+    display: inline-block;
+    background: #e60000;
+    border: none;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .4s;
+}
+
+.btn:hover {
+    background: white;
+    color: red;
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px red;
+}
+
+section:not(.hero) {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 36px;
+    margin-bottom: 35px;
+}
+
+.description {
+    max-width: 700px;
+    margin: auto;
+    line-height: 2;
+    color: #ccc;
+}
+
+.card {
+    background: linear-gradient(145deg, #292929, #080808);
+    border: 1px solid red;
+    padding: 35px 25px;
+    max-width: 350px;
+    margin: 20px auto;
+    border-radius: 15px;
+    box-shadow: 0 15px 30px #ff000033;
+    transition: .4s;
+    transform: perspective(900px) rotateX(3deg);
+}
+
+.card:hover {
+    transform: perspective(900px) rotateY(8deg) translateY(-10px);
+    box-shadow: 0 20px 40px #ff000077;
+}
+
+.card h3 {
+    color: red;
+    margin-bottom: 20px;
+}
+
+.card p {
+    margin: 15px 0;
+    color: #ddd;
+}
+
+.emoji {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 2px solid red;
+    transition: .4s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px red;
+}
+
+.plans {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.price-card h1 {
+    font-size: 60px;
+    color: red;
+    margin: 20px;
+    text-shadow: 0 0 15px red;
+}
+
+form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 16px;
+    background: #1c1c1c;
+    border: 1px solid #555;
+    color: white;
+    border-radius: 6px;
+    outline: none;
+    font-size: 16px;
+}
+
+input:focus, textarea:focus, select:focus {
+    border-color: red;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+#status {
+    margin-top: 20px;
+    color: #ff4545;
+}
+
+#contact p {
+    margin: 18px;
+}
+
+footer {
+    background: #151515;
+    padding: 30px;
+    text-align: center;
+    border-top: 2px solid red;
+    color: #aaa;
+}
+
+footer h2 {
+    margin-bottom: 15px;
+}
+
+@media(max-width: 700px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .hero {
+        min-height: 450px;
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #090909;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #171717;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid red;
+}
+
+header h1 {
+    color: white;
+}
+
+span {
+    color: red;
+}
+
+header button,
+form button {
+    background: red;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.container {
+    padding: 40px 7%;
+}
+
+.container h2 {
+    color: red;
+    margin: 30px 0 20px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
+    gap: 20px;
+}
+
+.box {
+    background: linear-gradient(145deg,#292929,#111);
+    padding: 25px;
+    text-align: center;
+    border: 1px solid red;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #ff000033;
+}
+
+.box h1 {
+    font-size: 40px;
+    color: red;
+    margin-top: 15px;
+}
+
+form {
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, select {
+    padding: 15px;
+    background: #202020;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+form button {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+form button:hover {
+    background: white;
+    color: red;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 550px;
+}
+
+th, td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #444;
+}
+
+th {
+    background: #b90000;
+}
+
+td button {
+    background: red;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #171717;
+    border-top: 2px solid red;
+}
